@@ -1,0 +1,110 @@
+
+/* Estilos generales */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #dbeafe, #e9d5ff);
+    min-height: 100vh;
+    padding: 50px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Título */
+h1 {
+    color: #4c1d95;
+    font-size: 32px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+/* Formulario */
+form {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+    width: 100%;
+    max-width: 450px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Campos de entrada */
+input {
+    padding: 13px;
+    border: 2px solid #ddd6fe;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #8b5cf6;
+    box-shadow: 0 0 5px rgba(139, 92, 246, 0.3);
+}
+
+/* Botón */
+button {
+    padding: 13px;
+    background: #7c3aed;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #5b21b6;
+    transform: translateY(-2px);
+}
+
+/* Lista de productos */
+ul {
+    list-style: none;
+    width: 100%;
+    max-width: 450px;
+    margin-top: 25px;
+}
+
+/* Elementos de la lista */
+li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    background: white;
+    padding: 18px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    color: #4c1d95;
+    font-size: 16px;
+    border-left: 5px solid #8b5cf6;
+}
+
+li button {
+    flex-shrink: 0;
+}
+
+/* Adaptación para celulares */
+@media (max-width: 480px) {
+    h1 {
+        font-size: 25px;
+    }
+
+    form {
+        padding: 20px;
+    }
+}
