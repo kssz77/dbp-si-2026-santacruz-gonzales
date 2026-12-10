@@ -27,7 +27,7 @@ Descripción de los proyectos
         2. api-productos
         API RESTful desarrollada con Node.js y Express que permite gestionar productos ( listar, consultar, crear, actualizar y eliminar) mediante formato JSON.
         3. clase12-calculadora
-        ...............................
+        Calculadora web interactiva desarrollada con HTML, CSS y JavaScript bajo un enfoque mobile-first, que permite el ingreso de datos por pantalla y teclado físico para realizar las cuatro operaciones básicas, limpieza de pantalla y cálculo de porcentaje.
 
 Requisitos
         Para ejecutar los proyectos es necesario tener instalado:
