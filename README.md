@@ -14,16 +14,20 @@ dbp-si-2026-santacruz-gonzales/
 ├── .gitignore
 ├── Santacruz/
 │   ├── mi-primer-banked/
-│   └── api-productos/
+│   |── api-productos/
+│   └── clase12-calculadora/
 └── Gonzales/
     ├── mi-primer-banked/
-    └── api-productos/
+    |── api-productos/
+    └── clase12-calculadora/
 
 Descripción de los proyectos
         1. mi-primer-banked
         Servidor básico desarrollado con Node.js y Express que maneja rutas HTTP y devuelve respuestas en formato texto y JSON.
         2. api-productos
         API RESTful desarrollada con Node.js y Express que permite gestionar productos ( listar, consultar, crear, actualizar y eliminar) mediante formato JSON.
+        3. clase12-calculadora
+        ...............................
 
 Requisitos
         Para ejecutar los proyectos es necesario tener instalado:
